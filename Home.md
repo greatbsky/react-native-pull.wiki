@@ -27,7 +27,8 @@
   3. 完整代码: https://github.com/greatbsky/react-native-pullview-demo
 
 ## 更多配置项
-  **下拉效果属性**
+
+ **下拉效果属性**
   1. **`onPulling`**: 处于`pulling`状态时执行的方法
   * **`onPullOk`**: 处于`pullok`状态时执行的方法
   * **`onPullRelease`**: 处于`pullrelease`状态时执行的方法
@@ -35,7 +36,8 @@
   * **`topIndicatorHeight`**: 顶部刷新指示组件的高度, 若定义了topIndicatorRender则同时需要此属性
   * **`isPullEnd`**: 是否已经下拉结束，若为true则隐藏顶部刷新指示组件，非必须
 
-  **普通refreshcontrol相关属性**
+ **普通refreshcontrol相关属性**
+
   * **`onRefresh`**: 开始刷新时调用的方法
   * **`refreshing`**: 指示是否正在刷新
 
