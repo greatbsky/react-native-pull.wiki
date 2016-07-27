@@ -30,8 +30,8 @@
 
   **下拉效果属性**
 
-  1 **`onPulling`**: 处于`pulling`状态时执行的方法
-  2 **`onPullOk`**: 处于`pullok`状态时执行的方法
+  1. **`onPulling`**: 处于`pulling`状态时执行的方法
+  2. **`onPullOk`**: 处于`pullok`状态时执行的方法
   * **`onPullRelease`**: 处于`pullrelease`状态时执行的方法
   * **`topIndicatorRender`**: 顶部刷新指示组件的渲染方法, 接受三个参数: ispulling, ispullok, ispullrelease
   * **`topIndicatorHeight`**: 顶部刷新指示组件的高度, 若定义了topIndicatorRender则同时需要此属性
