@@ -47,7 +47,7 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
 
 ## 更多配置项
 
- **下拉效果属性**
+ **`PullView` & `PullList` 下拉效果属性**
   1. **`onPulling`**: 处于`pulling`状态时执行的方法
   * **`onPullOk`**: 处于`pullok`状态时执行的方法
   * **`onPullRelease`**: 处于`pullrelease`状态时执行的方法
