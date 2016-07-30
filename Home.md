@@ -48,7 +48,9 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
 ## 更多配置项
 
  **`PullView` & `PullList` 下拉效果属性**
-  1. **`onPulling`**: 处于`pulling`状态时执行的方法
+
+  1. **`style`**: 设置组件样式，比如可以设置width/height/backgroudColor等
+  * **`onPulling`**: 处于`pulling`状态时执行的方法
   * **`onPullOk`**: 处于`pullok`状态时执行的方法
   * **`onPullRelease`**: 处于`pullrelease`状态时执行的方法
   * **`topIndicatorRender`**: 顶部刷新指示组件的渲染方法, 接受三个参数: ispulling, ispullok, ispullrelease
