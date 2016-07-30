@@ -1,19 +1,19 @@
-# react-native-pullview wiki(chinese)
+# react-native-pull wiki(chinese)
 
 `PullView` & `PullList`是两个实现`下拉刷新`的react native组件，可支持android & ios，简单易用！
 
 纯js代码，基于`ScrollView` & `ListView`封装. 比scrollview & ListView更强大，有三个下拉状态: **pulling**, **pullok**, **pullrelease**. `PullView`可以让你使用refreshControl或提供的相关属性实现类似于scrollview的pull-to-refresh. `PullList`可以让你使用`ListView`的所有属性。
 
 ## `PullView` Demo
-PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pullview-demo
+PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull-demo
 
-![](https://raw.githubusercontent.com/greatbsky/react-native-pullview-demo/master/PullViewDemo/image/demo.gif)
+![](https://raw.githubusercontent.com/greatbsky/react-native-pull-demo/master/PullViewDemo/image/demo.gif)
 
 ## `PullView` 使用方法
-  1. 执行`npm install react-native-pullview --save`
+  1. 执行`npm install react-native-pull --save`
   2. 编写代码:
   ```
-  import {PullView} from 'react-native-pullview';
+  import {PullView} from 'react-native-pull';
 
   onPullRelease(resolve) {
     //do something
@@ -24,17 +24,17 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
   //sth...
   </PullView>
   ```
-  3. 完整代码: https://github.com/greatbsky/react-native-pullview-demo/blob/master/PullViewDemo/app.js
+  3. 完整代码: https://github.com/greatbsky/react-native-pull-demo/blob/master/PullViewDemo/app.js
 
 ## `PullList` Demo
 
-  ![](https://raw.githubusercontent.com/greatbsky/react-native-pullview-demo/master/PullViewDemo/image/demo.gif)
+  ![](https://raw.githubusercontent.com/greatbsky/react-native-pull-demo/master/PullViewDemo/image/demo.gif)
 
 ## `PullList` 使用方法
-  1. 执行 `npm install react-native-pullview --save`
+  1. 执行 `npm install react-native-pull --save`
   2. 编写代码:
   ```
-    import {PullList} from 'react-native-pullview';
+    import {PullList} from 'react-native-pull';
 
     onPullRelease(resolve) {
       //do something
@@ -43,7 +43,7 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
 
     <PullList onPullRelease={this.onPullRelease} {...and some ListView Props}/>
   ```
-  3. 完整代码: https://github.com/greatbsky/react-native-pullview-demo/blob/master/PullListDemo/app.js
+  3. 完整代码: https://github.com/greatbsky/react-native-pull-demo/blob/master/PullListDemo/app.js
 
 ## 更多配置项
 
