@@ -1,6 +1,6 @@
 # react-native-pull wiki(chinese)
 
-`PullView` & `PullList`是两个实现`下拉刷新`的react native组件，可支持android & ios，简单易用！
+react-native-pull包含两个（`PullView` & `PullList`）可以实现`下拉刷新`的react native组件，可支持android & ios，简单易用！
 
 纯js代码，基于`ScrollView` & `ListView`封装. 比scrollview & ListView更强大，有三个下拉状态: **pulling**, **pullok**, **pullrelease**. `PullView`可以让你使用refreshControl或提供的相关属性实现类似于scrollview的pull-to-refresh. `PullList`可以让你使用`ListView`的所有属性。
 
