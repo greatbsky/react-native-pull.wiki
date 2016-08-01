@@ -28,7 +28,7 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
 
 ## `PullList` Demo
 
-  ![](https://raw.githubusercontent.com/greatbsky/react-native-pull-demo/master/PullViewDemo/image/demo.gif)
+  ![](https://raw.githubusercontent.com/greatbsky/react-native-pull-demo/master/PullListDemo/image/demo.gif)
 
 ## `PullList` 使用方法
   1. 执行 `npm install react-native-pull --save`
