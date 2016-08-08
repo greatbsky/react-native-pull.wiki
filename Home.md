@@ -58,7 +58,7 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
   * **`topIndicatorHeight`**: 顶部刷新指示组件的高度, 若定义了topIndicatorRender则同时需要此属性
   * **`isPullEnd`**: 是否已经下拉结束，若为true则隐藏顶部刷新指示组件，非必须
 
- **仅`PullView`支持普通refreshcontrol的相关属性**
+ **仅`PullView`支持的普通refreshcontrol的相关属性**
 
   * **`onRefresh`**: 开始刷新时调用的方法
   * **`refreshing`**: 指示是否正在刷新
