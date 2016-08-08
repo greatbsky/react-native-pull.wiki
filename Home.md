@@ -2,7 +2,7 @@
 
 react-native-pull包含两个（`PullView` & `PullList`）可以实现`下拉刷新`的react native组件，可支持android & ios，简单易用！
 
-纯js代码，基于`ScrollView` & `ListView`封装. 比scrollview & ListView更强大，有三个下拉状态: **pulling**, **pullok**, **pullrelease**. `PullView`可以让你使用refreshControl或提供的相关属性实现类似于scrollview的pull-to-refresh. `PullList`可以让你使用`ListView`的所有属性。
+纯js代码，基于`ScrollView` & `ListView`封装. 比scrollview & ListView更强大，有三个下拉状态: **pulling**, **pullok**, **pullrelease**. `PullView`可以让你使用refreshControl或提供的相关属性实现类似于scrollview的pull-to-refresh. `PullList`可以让你使用`ListView`的所有属性。你也可以使用`topIndicatorRender `和`onPushing`方法实现带有动画效果的自定义的topIndicator头部。
 
 ## `PullView` Demo
 PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull-demo
@@ -52,8 +52,9 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
   1. **`style`**: 设置组件样式，比如可以设置width/height/backgroudColor等
   * **`onPulling`**: 处于`pulling`状态时执行的方法
   * **`onPullOk`**: 处于`pullok`状态时执行的方法
-  * **`onPullRelease`**: 处于`pullrelease`状态时执行的方法
-  * **`topIndicatorRender`**: 顶部刷新指示组件的渲染方法, 接受三个参数: ispulling, ispullok, ispullrelease
+  * **`onPullRelease`**: 处于`pullrelease`状态时执行的方法，接受一个参数：`resolve`，最后执行完操作后应该调用`resolve()`。
+  * **`onPushing`**: 当从下往上推时执行的方法，接受一个参数：`gesturePosition`。gesturePosition是{x, y}json对象，当从上往下拉时gesturePosition.y > 0，当从下网上推时gesturePosition.y < 0。
+  * **`topIndicatorRender`**: 顶部刷新指示组件的渲染方法, 接受4个参数: `ispulling`, `ispullok`, `ispullrelease`，`gesturePosition`，你可以使用`gesturePosition`定义动画头部。
   * **`topIndicatorHeight`**: 顶部刷新指示组件的高度, 若定义了topIndicatorRender则同时需要此属性
   * **`isPullEnd`**: 是否已经下拉结束，若为true则隐藏顶部刷新指示组件，非必须
 
