@@ -53,7 +53,7 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
   * **`onPulling`**: 处于`pulling`状态时执行的方法
   * **`onPullOk`**: 处于`pullok`状态时执行的方法
   * **`onPullRelease`**: 处于`pullrelease`状态时执行的方法，接受一个参数：`resolve`，最后执行完操作后应该调用`resolve()`。
-  * **`onPushing`**: 当从下往上推时执行的方法，接受一个参数：`gesturePosition`。gesturePosition是{x, y}json对象，当从上往下拉时gesturePosition.y > 0，当从下网上推时gesturePosition.y < 0。
+  * **`onPushing`**: 当从下往上推时执行的方法，接受一个参数：`gesturePosition`。gesturePosition是json格式{x, y}对象，当从上往下拉时gesturePosition.y > 0，当从下往上推时gesturePosition.y < 0。
   * **`topIndicatorRender`**: 顶部刷新指示组件的渲染方法, 接受4个参数: `ispulling`, `ispullok`, `ispullrelease`，`gesturePosition`，你可以使用`gesturePosition`定义动画头部。
   * **`topIndicatorHeight`**: 顶部刷新指示组件的高度, 若定义了topIndicatorRender则同时需要此属性
   * **`isPullEnd`**: 是否已经下拉结束，若为true则隐藏顶部刷新指示组件，非必须
