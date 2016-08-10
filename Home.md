@@ -17,7 +17,9 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
 
   onPullRelease(resolve) {
     //do something
-    resolve();
+    setTimeout(() => {
+            resolve();
+        }, 3000);
   }
 
   <PullView onPullRelease={this.onPullRelease}>
