@@ -71,4 +71,4 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
 MIT License
 
 ## 关于
-欢迎各位童鞋提Bug及需求~~~
+欢迎各位童鞋提Bug~~~
