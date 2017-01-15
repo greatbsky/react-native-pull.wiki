@@ -10,7 +10,7 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
 ![](https://raw.githubusercontent.com/greatbsky/react-native-pull-demo/master/PullViewDemo/image/demo.gif)
 
 ## `PullView` 使用方法
-  1. 执行`npm install react-native-pull --save`
+  1. 执行`npm install react-native-pull@latest --save`
   2. 编写代码:
   ```
   import {PullView} from 'react-native-pull';
@@ -33,7 +33,7 @@ PullView & PullList 实例项目: https://github.com/greatbsky/react-native-pull
   ![](https://raw.githubusercontent.com/greatbsky/react-native-pull-demo/master/PullListDemo/image/demo.gif)
 
 ## `PullList` 使用方法
-  1. 执行 `npm install react-native-pull --save`
+  1. 执行 `npm install react-native-pull@latest --save`
   2. 编写代码:
   ```
     import {PullList} from 'react-native-pull';
